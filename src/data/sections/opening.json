@@ -1,0 +1,35 @@
+{
+  "sectionId": "opening",
+  "animationPreset": "center-focus",
+  "layout": {
+    "maxWidth": "430px",
+    "overlayOpacity": 0
+  },
+  "typography": {
+    "kickerFont": "cormorant-garamond",
+    "coupleNameFont": "cormorant-upright",
+    "dateFont": "cormorant-garamond"
+  },
+  "media": {
+    "coverImage": {
+      "src": "/images/opening/cover.webp",
+      "alt": "Foto sampul pembuka pernikahan"
+    },
+    "coupleImage": {
+      "src": "/images/opening/couple.jpeg",
+      "alt": "Foto pasangan mempelai"
+    }
+  },
+  "content": {
+    "kicker": "THE WEDDING OF",
+    "couple": {
+      "firstPerson": "Raka",
+      "secondPerson": "Nadia",
+      "separator": "&"
+    },
+    "eventDate": {
+      "display": "Sabtu, 24 Oktober 2026",
+      "iso": "2026-10-24"
+    }
+  }
+}

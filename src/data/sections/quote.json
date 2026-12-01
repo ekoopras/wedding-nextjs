@@ -1,0 +1,26 @@
+{
+  "sectionId": "quote",
+  "animationPreset": "center-focus",
+  "layout": {
+    "maxWidth": "430px",
+    "overlayOpacity": 0.45
+  },
+  "typography": {
+    "quoteFont": "cormorant-garamond",
+    "sourceFont": "cormorant-garamond"
+  },
+  "media": {
+    "coverImage": {
+      "src": "/images/quote/cover.webp",
+      "alt": "Foto latar bagian kutipan pernikahan"
+    },
+    "quoteImage": {
+      "src": "/images/quote/quote.png",
+      "alt": "Foto ilustrasi kutipan mempelai"
+    }
+  },
+  "content": {
+    "quote": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya.",
+    "source": "QS. Ar-Rum: 21"
+  }
+}
