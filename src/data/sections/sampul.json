@@ -1,0 +1,42 @@
+{
+  "sectionId": "sampul",
+  "enabled": true,
+  "animationPreset": "subtle-zoom",
+  "typography": {
+    "kickerFont": "cormorant-garamond",
+    "coupleNameFont": "cormorant-upright",
+    "dateFont": "cormorant-garamond",
+    "guestFont": "times-new-roman",
+    "buttonFont": "times-new-roman"
+  },
+  "content": {
+    "kicker": "The Wedding Of",
+    "couple": {
+      "bride": {
+        "nickname": "Nia",
+        "fullName": "Kurnia Wahyu Utami"
+      },
+      "groom": {
+        "nickname": "Agung",
+        "fullName": "Agung Romadoni"
+      },
+      "separator": "&",
+      "displayOrder": "bride-first"
+    },
+    "eventDateLabel": "Sabtu, 19 Desember 2026",
+    "guest": {
+      "greeting": "Kepada Yth. Bapak/Ibu/Saudara/i",
+      "defaultName": "Tamu Undangan",
+      "queryParamKey": "to"
+    },
+    "ctaButton": {
+      "label": "Buka Undangan",
+      "targetSectionId": "mempelai"
+    },
+    "background": {
+      "imageUrl": "/images/sampul/bg.jpeg",
+      "alt": "Foto sampul pernikahan Aisyah dan Raka",
+      "overlayOpacity": 0.45
+    }
+  }
+}

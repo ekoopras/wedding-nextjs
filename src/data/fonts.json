@@ -1,0 +1,36 @@
+{
+  "defaults": {
+    "display": "cormorant-upright",
+    "heading": "cormorant-garamond",
+    "body": "times-new-roman"
+  },
+  "fonts": {
+    "cormorant-garamond": {
+      "id": "cormorant-garamond",
+      "label": "Cormorant Garamond",
+      "source": "google",
+      "cssVariable": "--font-cormorant-garamond",
+      "fontFamily": "var(--font-cormorant-garamond), Georgia, serif",
+      "weights": [400, 500, 600, 700],
+      "styles": ["normal", "italic"]
+    },
+    "cormorant-upright": {
+      "id": "cormorant-upright",
+      "label": "Cormorant Upright",
+      "source": "google",
+      "cssVariable": "--font-cormorant-upright",
+      "fontFamily": "var(--font-cormorant-upright), Georgia, serif",
+      "weights": [400, 500, 600, 700],
+      "styles": ["normal"]
+    },
+    "times-new-roman": {
+      "id": "times-new-roman",
+      "label": "Times New Roman",
+      "source": "system",
+      "cssVariable": "--font-times-new-roman",
+      "fontFamily": "\"Times New Roman\", Times, Georgia, serif",
+      "weights": [400, 700],
+      "styles": ["normal", "italic"]
+    }
+  }
+}

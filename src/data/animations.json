@@ -1,0 +1,106 @@
+{
+  "defaultPreset": "soft-rise",
+  "viewport": {
+    "once": true,
+    "amount": 0.25
+  },
+  "presets": {
+    "soft-rise": {
+      "id": "soft-rise",
+      "label": "Soft Rise",
+      "initial": {
+        "opacity": 0,
+        "y": 24,
+        "scale": 1
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0,
+        "scale": 1
+      },
+      "exit": {
+        "opacity": 0,
+        "y": -16,
+        "scale": 1
+      },
+      "transition": {
+        "duration": 0.65,
+        "ease": [0.22, 1, 0.36, 1],
+        "delay": 0
+      }
+    },
+    "gentle-fade": {
+      "id": "gentle-fade",
+      "label": "Gentle Fade",
+      "initial": {
+        "opacity": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0,
+        "scale": 1
+      },
+      "exit": {
+        "opacity": 0,
+        "y": 0,
+        "scale": 1
+      },
+      "transition": {
+        "duration": 0.7,
+        "ease": "easeOut",
+        "delay": 0
+      }
+    },
+    "subtle-zoom": {
+      "id": "subtle-zoom",
+      "label": "Subtle Zoom",
+      "initial": {
+        "opacity": 0,
+        "y": 12,
+        "scale": 0.97
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0,
+        "scale": 1
+      },
+      "exit": {
+        "opacity": 0,
+        "y": -10,
+        "scale": 0.98
+      },
+      "transition": {
+        "duration": 0.75,
+        "ease": [0.22, 1, 0.36, 1],
+        "delay": 0.05
+      }
+    },
+    "stagger-cascade": {
+      "id": "stagger-cascade",
+      "label": "Stagger Cascade",
+      "initial": {
+        "opacity": 0,
+        "y": 18,
+        "scale": 1
+      },
+      "animate": {
+        "opacity": 1,
+        "y": 0,
+        "scale": 1
+      },
+      "exit": {
+        "opacity": 0,
+        "y": -12,
+        "scale": 1
+      },
+      "transition": {
+        "duration": 0.55,
+        "ease": [0.22, 1, 0.36, 1],
+        "staggerChildren": 0.12,
+        "delayChildren": 0.1
+      }
+    }
+  }
+}
