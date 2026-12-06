@@ -6,8 +6,8 @@
     "overlayOpacity": 0.45
   },
   "typography": {
-    "quoteFont": "cormorant-garamond",
-    "sourceFont": "cormorant-garamond"
+    "quoteFont": "times-new-roman",
+    "sourceFont": "times-new-roman"
   },
   "media": {
     "coverImage": {

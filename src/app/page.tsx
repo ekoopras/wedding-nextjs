@@ -4,16 +4,24 @@
 import { Suspense, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
+import animationsConfig from "@/data/animations.json";
 import { SampulSection } from "@/components/sections/SampulSection";
 import { OpeningSection } from "@/components/sections/OpeningSection";
 import { QuoteSection } from "@/components/sections/QuoteSection";
+import { MempelaiSection } from "@/components/sections/MempelaiSection";
+import { AcaraSection } from "@/components/sections/AcaraSection";
+import { LoveStorySection } from "@/components/sections/LoveStorySection";
+import { GallerySection } from "@/components/sections/GallerySection";
+import { PenutupSection } from "@/components/sections/PenutupSection";
 
-const SWEEP_EASE: [number, number, number, number] = [0.76, 0, 0.24, 1];
+type EaseTuple = [number, number, number, number];
 
 function UndanganContent() {
   const searchParams = useSearchParams();
   const guestName = searchParams.get("to") ?? undefined;
   const [isOpened, setIsOpened] = useState(false);
+
+  const { sampulExit, bodyEnter } = animationsConfig.pageTransition;
 
   const handleOpenInvitation = () => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
@@ -27,21 +35,46 @@ function UndanganContent() {
           isOpened ? "min-h-[100svh]" : "h-[100svh]"
         }`}
       >
-        {/* Halaman undangan: dirender di belakang sampul, terpotong setinggi layar sebelum dibuka */}
-        <div className="flex w-full flex-col">
-          <OpeningSection />
-          <QuoteSection />
+        {/* Konten utama undangan */}
+        <div
+          key={isOpened ? "body-opened" : "body-closed"}
+          className="flex w-full flex-col"
+        >
+          <motion.div
+            initial={
+              isOpened
+                ? { opacity: bodyEnter.initialOpacity, y: bodyEnter.initialY }
+                : false
+            }
+            animate={{ opacity: 1, y: 0 }}
+            transition={{
+              duration: bodyEnter.duration,
+              ease: bodyEnter.ease as EaseTuple,
+            }}
+            className="flex w-full flex-col"
+          >
+            <OpeningSection />
+            <QuoteSection />
+            <MempelaiSection />
+            <AcaraSection />
+            <LoveStorySection />
+            <GallerySection />
+            <PenutupSection />
+          </motion.div>
         </div>
 
         {/* Sampul menutupi, lalu disapu ke atas */}
-        <AnimatePresence initial={false}>
+        <AnimatePresence>
           {!isOpened && (
             <motion.div
               key="sampul-view"
-              initial={{ y: 0 }}
-              animate={{ y: 0 }}
-              exit={{ y: "-100%" }}
-              transition={{ duration: 0.9, ease: SWEEP_EASE }}
+              initial={{ y: 0, opacity: 1 }}
+              animate={{ y: 0, opacity: 1 }}
+              exit={{ y: sampulExit.y, opacity: sampulExit.opacity }}
+              transition={{
+                duration: sampulExit.duration,
+                ease: sampulExit.ease as EaseTuple,
+              }}
               className="absolute inset-x-0 top-0 z-50 h-[100svh] w-full will-change-transform"
             >
               <SampulSection

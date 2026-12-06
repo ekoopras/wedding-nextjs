@@ -1,0 +1,48 @@
+{
+    "sectionId": "mempelai",
+    "animationPreset": "center-focus",
+    "layout": {
+      "maxWidth": "430px",
+      "overlayOpacity": 0.45
+    },
+    "typography": {
+      "headingFont": "cormorant-garamond",
+      "nameFont": "cormorant-upright",
+      "detailFont": "times-new-roman"
+    },
+    "media": {
+      "backgroundImage": {
+        "src": "/images/mempelai/bg.jpg",
+        "alt": "Foto latar bagian informasi mempelai"
+      },
+      "groom": {
+        "src": "/images/mempelai/groom.jpg",
+        "alt": "Foto mempelai pria"
+      },
+      "bride": {
+        "src": "/images/mempelai/bride.jpg",
+        "alt": "Foto mempelai wanita"
+      }
+    },
+    "content": {
+      "kicker": "MEMPELAI",
+      "title": "Assalamu'alaikum Wr. Wb",
+      "openingText": "Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i serta kerabat sekalian untuk menghadiri acara pernikahan kami.",
+      "displayOrder": "groom-first",
+      "connector": "&",
+      "groom": {
+        "nickname": "Raka",
+        "fullName": "Raka Pratama Putra, S.Kom.",
+        "childOrder": "Putra pertama dari pasangan",
+        "parents": "Bapak Hendra Wijaya & Ibu Ratna Sari",
+        "instagram": "@rakapratama"
+      },
+      "bride": {
+        "nickname": "Nadia",
+        "fullName": "Nadia Kusuma Wardani, S.Ak.",
+        "childOrder": "Putri kedua dari pasangan",
+        "parents": "Bapak Bambang Kusuma & Ibu Siti Aminah",
+        "instagram": "@nadiakusuma"
+      }
+    }
+  }

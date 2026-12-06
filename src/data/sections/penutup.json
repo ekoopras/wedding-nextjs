@@ -1,0 +1,31 @@
+{
+    "sectionId": "penutup",
+    "animationPreset": "center-focus",
+    "layout": {
+      "maxWidth": "430px",
+      "overlayOpacity": 0.45
+    },
+    "typography": {
+      "headingFont": "cormorant-garamond",
+      "nameFont": "cormorant-upright",
+      "detailFont": "cormorant-garamond"
+    },
+    "media": {
+      "backgroundImage": {
+        "src": "/images/penutup/bg.jpg",
+        "alt": "Foto latar bagian penutup"
+      },
+      "foto": {
+        "src": "/images/penutup/couple.jpeg",
+        "alt": "Foto penutup kedua mempelai"
+      }
+    },
+    "content": {
+      "diskripsi": "Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu atas pernikahan kami. Terima kasih atas segala perhatian, doa, dan kasih sayang yang diberikan.",
+      "namaMempelai": {
+        "firstName": "Raka",
+        "separator": "&",
+        "secondName": "Nadia"
+      }
+    }
+  }

@@ -1,0 +1,51 @@
+{
+    "sectionId": "acara",
+    "animationPreset": "center-focus",
+    "layout": {
+      "maxWidth": "430px",
+      "overlayOpacity": 0.45
+    },
+    "typography": {
+      "headingFont": "cormorant-garamond",
+      "titleFont": "cormorant-upright",
+      "detailFont": "times-new-roman"
+    },
+    "media": {
+      "backgroundImage": {
+        "src": "/images/acara/bg.webp",
+        "srcc": "/images/acara/bg.webp",
+        "alt": "Foto latar bagian detail acara pernikahan"
+      },
+      "cardImage": {
+    "src": "/images/acara/card.jpg",
+    "alt": "Gambar angsa di dasar kartu acara"
+  }
+    },
+    "content": {
+      "kicker": "WAKTU & TEMPAT",
+      "title": "Rangkaian Acara",
+      "subtitle": "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.",
+      "events": [
+        {
+          "id": "akad",
+          "title": "Akad Nikah",
+          "date": "Sabtu, 20 Februari 2027",
+          "time": "08.00 – 10.00 WIB",
+          "venueName": "Gedung Serbaguna",
+          "address": "Jl. Contoh Alamat No. 12, Kecamatan, Kota",
+          "mapUrl": "https://maps.google.com/?q=-7.5300,110.6000",
+          "mapLabel": "Lihat Lokasi"
+        },
+        {
+          "id": "resepsi",
+          "title": "Resepsi Pernikahan",
+          "date": "Sabtu, 20 Februari 2027",
+          "time": "11.00 – 14.00 WIB",
+          "venueName": "Gedung Serbaguna",
+          "address": "Jl. Contoh Alamat No. 12, Kecamatan, Kota",
+          "mapUrl": "https://maps.google.com/?q=-7.5300,110.6000",
+          "mapLabel": "Lihat Lokasi"
+        }
+      ]
+    }
+  }

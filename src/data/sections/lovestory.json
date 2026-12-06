@@ -1,0 +1,47 @@
+{
+    "sectionId": "love-story",
+    "animationPreset": "center-focus",
+    "layout": {
+      "maxWidth": "430px",
+      "overlayOpacity": 0.45
+    },
+    "typography": {
+      "headingFont": "cormorant-garamond",
+      "titleFont": "cormorant-upright",
+      "detailFont": "cormorant-garamond"
+    },
+    "media": {
+      "backgroundImage": {
+        "src": "/images/lovestory/bg.webp",
+        "alt": "Foto latar bagian our love story"
+      },
+      "img": {
+        "src": "/images/lovestory/gambar.jpeg",
+        "alt": "Foto kisah cinta mempelai"
+      },
+      "img2": {
+        "src": "/images/lovestory/gambar2.jpeg",
+        "alt": "Foto kedua kisah cinta mempelai"
+      }
+    },
+    "content": {
+      "title": "Our Love Story",
+      "stories": [
+        {
+          "id": "awal-kisah",
+          "title": "Awal Kisah",
+          "deskripsi": "Pertemuan pertama yang sederhana perlahan menghadirkan cerita baru dan saling mengenal lebih dekat."
+        },
+        {
+          "id": "tumbuh-bersama",
+          "title": "Tumbuh Bersama",
+          "deskripsi": "Seiring waktu berjalan, kami belajar saling menguatkan, memahami, dan bertumbuh dalam setiap proses."
+        },
+        {
+          "id": "janji-setia",
+          "title": "Janji Setia",
+          "deskripsi": "Kini kami melangkah ke babak baru untuk menyatukan komitmen dan menua bersama dalam ikatan pernikahan."
+        }
+      ]
+    }
+  }

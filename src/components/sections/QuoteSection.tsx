@@ -41,7 +41,8 @@ export function QuoteSection() {
       {/* Layer 20: Gambar konten (lingkaran) */}
       <SectionMotion
         presetKey={animationPreset}
-        delay={0.5}
+        inView
+        delay={0.1}
         className="relative z-20 flex w-full flex-col items-center"
       >
         <div className="mx-auto aspect-square w-[4rem] overflow-hidden rounded-full bg-stone-900 shadow-lg">
@@ -56,11 +57,12 @@ export function QuoteSection() {
       {/* Layer 20: Teks kutipan & sumber */}
       <SectionMotion
         presetKey={animationPreset}
-        delay={1.0}
+        inView
+        delay={0.25}
         className="relative z-20 flex w-full max-w-md flex-col items-center gap-8"
       >
         <blockquote
-          className="text-base leading-[1.9] font-normal text-stone-100"
+          className="text-[12px] leading-[1.9] font-normal text-stone-100"
           style={{ fontFamily: getFontFamily(typography.quoteFont) }}
         >
           &ldquo;{content.quote}&rdquo;

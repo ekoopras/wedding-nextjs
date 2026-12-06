@@ -4,6 +4,7 @@
     "once": true,
     "amount": 0.25
   },
+
   "presets": {
     "center-focus": {
       "label": "Center Focus",
@@ -27,6 +28,21 @@
         "ease": [0.4, 0, 0.2, 1],
         "delay": 0
       }
+    }
+  },
+
+  "pageTransition": {
+    "sampulExit": {
+      "y": "-100%",
+      "opacity": 0.92,
+      "duration": 0.9,
+      "ease": [0.76, 0, 0.24, 1]
+    },
+    "bodyEnter": {
+      "initialY": 24,
+      "initialOpacity": 0.92,
+      "duration": 0.75,
+      "ease": [0.22, 1, 0.36, 1]
     }
   }
 }

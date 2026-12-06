@@ -45,7 +45,7 @@ export function SampulSection({
       {/* Layer 20: Konten utama */}
 
       <div className="relative z-20 mt-12 flex flex-col items-center gap-3">
-        <SectionMotion presetKey={animationPreset} delay={1}>
+        <SectionMotion presetKey={animationPreset} delay={0.5}>
           <p
             className="text-sm tracking-[0.25em] uppercase"
             style={{ fontFamily: getFontFamily(typography.kickerFont) }}
@@ -54,7 +54,7 @@ export function SampulSection({
           </p>
         </SectionMotion>
 
-        <SectionMotion presetKey={animationPreset} delay={1.5}>
+        <SectionMotion presetKey={animationPreset} delay={1}>
           <h1
             className="text-5xl leading-tight font-normal tracking-wide"
             style={{ fontFamily: getFontFamily(typography.coupleNameFont) }}
@@ -67,7 +67,7 @@ export function SampulSection({
       </div>
 
       <div className="relative z-20 mb-14 flex w-full flex-col items-center gap-4">
-        <SectionMotion presetKey={animationPreset} delay={2}>
+        <SectionMotion presetKey={animationPreset} delay={1.5}>
           <div
             className="mb-5 flex flex-col items-center space-y-4 text-stone-200"
             style={{ fontFamily: getFontFamily(typography.guestFont) }}
@@ -79,12 +79,12 @@ export function SampulSection({
           </div>
         </SectionMotion>
 
-        <SectionMotion presetKey={animationPreset} delay={2.5}>
+        <SectionMotion presetKey={animationPreset} delay={2}>
           <button
             type="button"
             onClick={onOpenInvitation}
             style={{ fontFamily: getFontFamily(typography.buttonFont) }}
-            className="rounded-full border border-white bg-white px-7 py-2.5 text-sm font-medium text-stone-950 shadow-sm transition active:scale-95"
+            className="rounded-full border border-white bg-white px-5 py-1.5 text-sm font-medium text-stone-950 shadow-sm transition active:scale-95"
           >
             {content.ctaButton.label}
           </button>

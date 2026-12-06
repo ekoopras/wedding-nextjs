@@ -44,11 +44,12 @@ export function OpeningSection() {
       <div className="relative z-20 flex flex-col items-center gap-6">
         <SectionMotion
           presetKey={animationPreset}
+          inView
           delay={0.5}
           className="flex flex-col items-center"
         >
           <p
-            className="text-[10px] font-semibold uppercase tracking-[0.2em] text-gray-900"
+            className="text-[12px] font-bold uppercase tracking-[0.1em] text-gray-900"
             style={{ fontFamily: getFontFamily(typography.kickerFont) }}
           >
             {content.kicker}
@@ -60,7 +61,7 @@ export function OpeningSection() {
           delay={0.9}
           className="flex w-full max-w-[260px] flex-col items-center"
         >
-          <div className="mx-auto h-[17rem] w-[10rem] overflow-hidden rounded-full border-2 border-white bg-stone-900 shadow-lg">
+          <div className="mx-auto h-[17rem] w-[10rem] overflow-hidden rounded-full border-3 border-white bg-stone-900 shadow-2xl">
             <img
               src={media.coupleImage.src}
               alt={media.coupleImage.alt}
@@ -77,7 +78,7 @@ export function OpeningSection() {
         className="relative z-20 mt-14 flex flex-col items-center gap-4"
       >
         <h2
-          className="text-4xl font-normal leading-tight tracking-wide text-stone-800"
+          className="text-[2.5rem] font-bold leading-tight tracking-wide text-stone-800"
           style={{ fontFamily: getFontFamily(typography.coupleNameFont) }}
         >
           <span>{firstPerson}</span>
@@ -87,7 +88,7 @@ export function OpeningSection() {
 
         <time
           dateTime={content.eventDate.iso}
-          className="text-sm font-semibold uppercase tracking-[0.2em] text-stone-800"
+          className="text-[18px] font-bold uppercase tracking-[0.1em] text-stone-800"
           style={{ fontFamily: getFontFamily(typography.dateFont) }}
         >
           {content.eventDate.display}
