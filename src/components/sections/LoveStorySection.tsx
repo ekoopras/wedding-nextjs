@@ -1,8 +1,14 @@
 // src/components/sections/LoveStorySection.tsx
 "use client";
 
-import lovestoryData from "@/data/sections/lovestory.json";
+import defaultLovestoryData from "@/data/sections/lovestory.json";
 import { SectionMotion } from "@/components/motion/SectionMotion";
+
+export type LoveStoryData = typeof defaultLovestoryData;
+
+interface LoveStorySectionProps {
+  data?: LoveStoryData;
+}
 
 type FontKey = "cormorant-garamond" | "cormorant-upright" | "times-new-roman";
 
@@ -22,9 +28,11 @@ interface StoryItem {
   deskripsi: string;
 }
 
-export function LoveStorySection() {
+export function LoveStorySection({
+  data = defaultLovestoryData,
+}: LoveStorySectionProps) {
   const { sectionId, animationPreset, layout, typography, media, content } =
-    lovestoryData;
+    data;
 
   const stories = content.stories as StoryItem[];
 

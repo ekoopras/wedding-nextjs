@@ -1,0 +1,45 @@
+{
+    "sectionId": "gallery",
+    "animationPreset": "center-focus",
+    "layout": {
+      "maxWidth": "430px",
+      "overlayOpacity": 0.45
+    },
+    "typography": {
+      "headingFont": "cormorant-garamond",
+      "titleFont": "cormorant-upright",
+      "detailFont": "cormorant-garamond"
+    },
+    "media": {
+      "backgroundImage": {
+        "src": "/images/gallery/bg.jpg",
+        "alt": "Foto latar bagian galeri"
+      }
+    },
+    "content": {
+      "title": "Galeri",
+      "deskripsi": "Kumpulan potret momen kebersamaan kami yang tersimpan dalam bingkai kenangan.",
+      "photos": [
+        {
+          "id": "foto-1",
+          "src": "/images/gallery/img1.jpeg",
+          "alt": "Foto galeri 1"
+        },
+        {
+          "id": "foto-2",
+          "src": "/images/gallery/img2.jpeg",
+          "alt": "Foto galeri 2"
+        },
+        {
+          "id": "foto-3",
+          "src": "/images/gallery/img3.jpeg",
+          "alt": "Foto galeri 3"
+        },
+        {
+          "id": "foto-4",
+          "src": "/images/gallery/img4.jpeg",
+          "alt": "Foto galeri 4"
+        }
+      ]
+    }
+  }

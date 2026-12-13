@@ -1,7 +1,13 @@
 "use client";
 
-import quoteData from "@/data/sections/quote.json";
+import defaultQuoteData from "@/data/sections/quote.json";
 import { SectionMotion } from "@/components/motion/SectionMotion";
+
+export type QuoteData = typeof defaultQuoteData;
+
+interface QuoteSectionProps {
+  data?: QuoteData;
+}
 
 type FontKey = "cormorant-garamond" | "cormorant-upright" | "times-new-roman";
 
@@ -15,9 +21,9 @@ function getFontFamily(fontKey: string): string {
   return registry[fontKey as FontKey] ?? registry["cormorant-garamond"];
 }
 
-export function QuoteSection() {
+export function QuoteSection({ data = defaultQuoteData }: QuoteSectionProps) {
   const { sectionId, animationPreset, layout, typography, media, content } =
-    quoteData;
+    data;
 
   return (
     <section

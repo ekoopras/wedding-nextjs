@@ -1,8 +1,14 @@
 // src/components/sections/PenutupSection.tsx
 "use client";
 
-import penutupData from "@/data/sections/penutup.json";
+import defaultPenutupData from "@/data/sections/penutup.json";
 import { SectionMotion } from "@/components/motion/SectionMotion";
+
+export type PenutupData = typeof defaultPenutupData;
+
+interface PenutupSectionProps {
+  data?: PenutupData;
+}
 
 type FontKey = "cormorant-garamond" | "cormorant-upright" | "times-new-roman";
 
@@ -16,9 +22,11 @@ function getFontFamily(fontKey: string): string {
   return registry[fontKey as FontKey] ?? registry["cormorant-garamond"];
 }
 
-export function PenutupSection() {
+export function PenutupSection({
+  data = defaultPenutupData,
+}: PenutupSectionProps) {
   const { sectionId, animationPreset, layout, typography, media, content } =
-    penutupData;
+    data;
 
   return (
     <section

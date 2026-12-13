@@ -1,0 +1,27 @@
+{
+    "sectionId": "ucapan",
+    "animationPreset": "fadeUp",
+    "layout": {
+      "maxWidth": "430px",
+      "overlayOpacity": 0.5
+    },
+    "typography": {
+      "titleFont": "cormorant-garamond",
+      "detailFont": "cormorant-garamond"
+    },
+    "media": {
+      "backgroundImage": {
+        "src": "/images/ucapan/bg.webp",
+        "alt": "Gambar latar bagian ucapan selamat"
+      }
+    },
+    "content": {
+      "title": "Ucapan & Doa Restu",
+      "subtitle": "Sebuah kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan memberikan doa restu.",
+      "namePlaceholder": "Nama Lengkap",
+      "messagePlaceholder": "Tuliskan ucapan dan doa restu Anda...",
+      "submitLabel": "Kirim Ucapan",
+      "submittingLabel": "Mengirim...",
+      "emptyText": "Belum ada ucapan yang masuk. Jadilah yang pertama mengirim doa."
+    }
+  }

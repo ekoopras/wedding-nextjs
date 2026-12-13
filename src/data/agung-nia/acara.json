@@ -1,0 +1,41 @@
+{
+    "sectionId": "acara",
+    "animationPreset": "center-focus",
+    "layout": {
+      "maxWidth": "430px",
+      "overlayOpacity": 0.45
+    },
+    "typography": {
+      "headingFont": "cormorant-garamond",
+      "titleFont": "cormorant-upright",
+      "detailFont": "times-new-roman"
+    },
+    "media": {
+      "backgroundImage": {
+        "src": "/images/acara/bg.webp",
+        "srcc": "/images/acara/bg.webp",
+        "alt": "Foto latar bagian detail acara pernikahan"
+      },
+      "cardImage": {
+    "src": "/images/acara/card.jpg",
+    "alt": "Gambar angsa di dasar kartu acara"
+  }
+    },
+    "content": {
+      "kicker": "WAKTU & TEMPAT",
+      "title": "Rangkaian Acara",
+      "subtitle": "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.",
+      "events": [
+        {
+          "id": "ngunduh",
+          "title": "Ngunduh Mantu",
+          "date": "Senin, 28 Desember 2026",
+          "time": "09.00 WIB s/d selesai",
+          "venueName": "Rumah Mempelai Pria",
+          "address": "pendekan 03/02 Sambi Sambi Boyolali",
+          "mapUrl": "https://maps.app.goo.gl/pGgFdU83j1ePSWJ9A?g_st=aw",
+          "mapLabel": "Lihat Lokasi"
+        }
+      ]
+    }
+  }

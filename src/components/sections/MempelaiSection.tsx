@@ -1,8 +1,14 @@
 // src/components/sections/MempelaiSection.tsx
 "use client";
 
-import mempelaiData from "@/data/sections/mempelai.json";
+import defaultMempelaiData from "@/data/sections/mempelai.json";
 import { SectionMotion } from "@/components/motion/SectionMotion";
+
+export type MempelaiData = typeof defaultMempelaiData;
+
+interface MempelaiSectionProps {
+  data?: MempelaiData;
+}
 
 type FontKey = "cormorant-garamond" | "cormorant-upright" | "times-new-roman";
 
@@ -21,36 +27,38 @@ interface PersonProfile {
   fullName: string;
   childOrder: string;
   parents: string;
-  instagram?: string;
+  // instagram?: string;
 }
 
-function getInstagramUrl(value: string): string {
-  if (value.startsWith("http")) return value;
-  return `https://instagram.com/${value.replace("@", "")}`;
-}
+// function getInstagramUrl(value: string): string {
+//   if (value.startsWith("http")) return value;
+//   return `https://instagram.com/${value.replace("@", "")}`;
+// }
 
-function InstagramIcon() {
-  return (
-    <svg
-      viewBox="0 0 24 24"
-      className="h-4 w-4"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <rect x="3" y="3" width="18" height="18" rx="5" />
-      <circle cx="12" cy="12" r="4" />
-      <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
-    </svg>
-  );
-}
+// function InstagramIcon() {
+//   return (
+//     <svg
+//       viewBox="0 0 24 24"
+//       className="h-4 w-4"
+//       fill="none"
+//       stroke="currentColor"
+//       strokeWidth="2"
+//       strokeLinecap="round"
+//       strokeLinejoin="round"
+//       aria-hidden="true"
+//     >
+//       <rect x="3" y="3" width="18" height="18" rx="5" />
+//       <circle cx="12" cy="12" r="4" />
+//       <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+//     </svg>
+//   );
+// }
 
-export function MempelaiSection() {
+export function MempelaiSection({
+  data = defaultMempelaiData,
+}: MempelaiSectionProps) {
   const { sectionId, animationPreset, layout, typography, media, content } =
-    mempelaiData;
+    data;
 
   const isGroomFirst = content.displayOrder === "groom-first";
 
@@ -70,7 +78,7 @@ export function MempelaiSection() {
     baseDelay: number
   ) => (
     <div className="flex w-full flex-col items-center">
-      <SectionMotion
+      {/* <SectionMotion
         presetKey={animationPreset}
         inView
         delay={baseDelay}
@@ -83,7 +91,7 @@ export function MempelaiSection() {
             className="h-full w-full object-cover object-center"
           />
         </div>
-      </SectionMotion>
+      </SectionMotion> */}
 
       <SectionMotion
         presetKey={animationPreset}
@@ -105,7 +113,7 @@ export function MempelaiSection() {
           {person.childOrder} {person.parents}
         </p>
 
-        {person.instagram && (
+        {/* {person.instagram && (
           <a
             href={getInstagramUrl(person.instagram)}
             target="_blank"
@@ -115,7 +123,7 @@ export function MempelaiSection() {
           >
             <InstagramIcon />
           </a>
-        )}
+        )} */}
       </SectionMotion>
     </div>
   );

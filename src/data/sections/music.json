@@ -1,0 +1,17 @@
+{
+    "sectionId": "music",
+    "enabled": true,
+    "title": "Lagu Pilihan Kami",
+    "artist": "",
+    "src": "/audio/namaA-namaB.mp3",
+    "volume": 0.4,
+    "loop": true,
+    "typography": {
+      "font": "cormorant-garamond"
+    },
+    "labels": {
+      "play": "Putar Musik",
+      "pause": "Jeda Musik",
+      "muted": "Musik Mati"
+    }
+  }

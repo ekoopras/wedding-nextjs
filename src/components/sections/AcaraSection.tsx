@@ -1,8 +1,14 @@
 // src/components/sections/AcaraSection.tsx
 "use client";
 
-import acaraData from "@/data/sections/acara.json";
+import defaultAcaraData from "@/data/sections/acara.json";
 import { SectionMotion } from "@/components/motion/SectionMotion";
+
+export type AcaraData = typeof defaultAcaraData;
+
+interface AcaraSectionProps {
+  data?: AcaraData;
+}
 
 type FontKey = "cormorant-garamond" | "cormorant-upright" | "times-new-roman";
 
@@ -40,9 +46,9 @@ function PinIcon({ className = "h-5 w-5" }: { className?: string }) {
   );
 }
 
-export function AcaraSection() {
+export function AcaraSection({ data = defaultAcaraData }: AcaraSectionProps) {
   const { sectionId, animationPreset, layout, typography, media, content } =
-    acaraData;
+    data;
 
   const events = content.events as EventItem[];
 

@@ -1,8 +1,14 @@
 // src/components/sections/GallerySection.tsx
 "use client";
 
-import galleryData from "@/data/sections/gallery.json";
+import defaultGalleryData from "@/data/sections/gallery.json";
 import { SectionMotion } from "@/components/motion/SectionMotion";
+
+export type GalleryData = typeof defaultGalleryData;
+
+interface GallerySectionProps {
+  data?: GalleryData;
+}
 
 type FontKey = "cormorant-garamond" | "cormorant-upright" | "times-new-roman";
 
@@ -22,16 +28,16 @@ interface GalleryPhoto {
   alt: string;
 }
 
-export function GallerySection() {
+export function GallerySection({
+  data = defaultGalleryData,
+}: GallerySectionProps) {
   const { sectionId, animationPreset, layout, typography, media, content } =
-    galleryData;
+    data;
 
   const photos = content.photos as GalleryPhoto[];
 
   // Opsional: video di atas grid (tambahkan "video": { "src": "...", "poster": "..." } di media)
-  const video = (
-    media as { video?: { src: string; poster?: string } }
-  ).video;
+  const video = (media as { video?: { src: string; poster?: string } }).video;
 
   return (
     <section

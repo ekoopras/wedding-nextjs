@@ -1,7 +1,13 @@
 "use client";
 
-import openingData from "@/data/sections/opening.json";
+import defaultOpeningData from "@/data/sections/opening.json";
 import { SectionMotion } from "@/components/motion/SectionMotion";
+
+export type OpeningData = typeof defaultOpeningData;
+
+interface OpeningSectionProps {
+  data?: OpeningData;
+}
 
 type FontKey = "cormorant-garamond" | "cormorant-upright" | "times-new-roman";
 
@@ -15,9 +21,11 @@ function getFontFamily(fontKey: string): string {
   return registry[fontKey as FontKey] ?? registry["cormorant-garamond"];
 }
 
-export function OpeningSection() {
+export function OpeningSection({
+  data = defaultOpeningData,
+}: OpeningSectionProps) {
   const { sectionId, animationPreset, layout, typography, media, content } =
-    openingData;
+    data;
 
   const { firstPerson, secondPerson, separator } = content.couple;
 

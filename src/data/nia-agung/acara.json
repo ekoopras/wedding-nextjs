@@ -1,0 +1,51 @@
+{
+    "sectionId": "acara",
+    "animationPreset": "center-focus",
+    "layout": {
+      "maxWidth": "430px",
+      "overlayOpacity": 0.45
+    },
+    "typography": {
+      "headingFont": "cormorant-garamond",
+      "titleFont": "cormorant-upright",
+      "detailFont": "times-new-roman"
+    },
+    "media": {
+      "backgroundImage": {
+        "src": "/images/acara/bg.webp",
+        "srcc": "/images/acara/bg.webp",
+        "alt": "Foto latar bagian detail acara pernikahan"
+      },
+      "cardImage": {
+    "src": "/images/acara/card.jpg",
+    "alt": "Gambar angsa di dasar kartu acara"
+  }
+    },
+    "content": {
+      "kicker": "WAKTU & TEMPAT",
+      "title": "Rangkaian Acara",
+      "subtitle": "Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.",
+      "events": [
+        {
+          "id": "akad",
+          "title": "Akad Nikah",
+          "date": "Minggu, 27 Desember 2026",
+          "time": "07.00 WIB s/d selesai",
+          "venueName": "Kantor KUA Sambi",
+          "address": "Jl. Bangak-Simo KM. 08, Sambi, Dusun II, Babadan, Boyolali, Kabupaten Boyolali, Jawa Tengah",
+          "mapUrl": "https://maps.app.goo.gl/kgScKmpPmTJV1fbT9",
+          "mapLabel": "Lihat Lokasi"
+        },
+        {
+          "id": "resepsi",
+          "title": "Resepsi Pernikahan",
+          "date": "Minggu, 27 Desember 2026",
+          "time": "08.30 WIB s/d selesai",
+          "venueName": "GOR KPN (Gumukrejo Sambi Boyolali)",
+          "address": "Dusun II, Sambi, Kec. Sambi, Kabupaten Boyolali, Jawa Tengah",
+          "mapUrl": "https://maps.app.goo.gl/YTrc6U9qDbLPEvFe7",
+          "mapLabel": "Lihat Lokasi"
+        }
+      ]
+    }
+  }

@@ -1,20 +1,24 @@
 // src/components/sections/SampulSection.tsx
 "use client";
 
-import sampulData from "@/data/sections/sampul.json";
+import defaultSampulData from "@/data/sections/sampul.json";
 import { getFontFamily } from "@/config/fontRegistry";
 import { SectionMotion } from "@/components/motion/SectionMotion";
 
+export type SampulData = typeof defaultSampulData;
+
 interface SampulSectionProps {
+  data?: SampulData;
   guestName?: string;
   onOpenInvitation?: () => void;
 }
 
 export function SampulSection({
+  data = defaultSampulData,
   guestName,
   onOpenInvitation,
 }: SampulSectionProps) {
-  const { typography, content, animationPreset, sectionId } = sampulData;
+  const { typography, content, animationPreset, sectionId } = data;
   const { bride, groom, separator, displayOrder } = content.couple;
   const { imageUrl, alt, overlayOpacity } = content.background;
 
@@ -43,7 +47,6 @@ export function SampulSection({
       />
 
       {/* Layer 20: Konten utama */}
-
       <div className="relative z-20 mt-12 flex flex-col items-center gap-3">
         <SectionMotion presetKey={animationPreset} delay={0.5}>
           <p
