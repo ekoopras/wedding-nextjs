@@ -3,16 +3,11 @@ import type { Metadata, Viewport } from "next";
 import { allFontVariables } from "@/config/fontRegistry";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
-  ? process.env.NEXT_PUBLIC_SITE_URL
-  : process.env.VERCEL_URL
-  ? `https://${process.env.VERCEL_URL}`
-  : "http://localhost:3000";
-
+const siteUrl = "https://inv-arahub.vercel.app"; // ganti dengan URL tujuan kamu (tanpa "/" di akhir)
 const defaultTitle = "Undangan Pernikahan — Nia & Agung";
 const defaultDescription =
   "ini adalah link undangan pernikahan digital, jika diklik akan mengarah ke browser bukan aplikasi";
-const sharedImage = "/images/meta/og-wedding.jpeg";
+const sharedImage = "/images/meta/og-wedding.jpg"; // sesuaikan nama file di public/images/meta/
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
