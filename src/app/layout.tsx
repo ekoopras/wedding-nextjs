@@ -3,9 +3,41 @@ import type { Metadata, Viewport } from "next";
 import { allFontVariables } from "@/config/fontRegistry";
 import "./globals.css";
 
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
+  ? process.env.NEXT_PUBLIC_SITE_URL
+  : process.env.VERCEL_URL
+  ? `https://${process.env.VERCEL_URL}`
+  : "http://localhost:3000";
+
+const defaultTitle = "Undangan Pernikahan — Nia & Agung";
+const defaultDescription =
+  "ini adalah link undangan pernikahan digital, jika diklik akan mengarah ke browser bukan aplikasi";
+const sharedImage = "/images/meta/og-wedding.jpeg";
+
 export const metadata: Metadata = {
-  title: "Undangan Pernikahan — Aisyah & Raka",
-  description: "Undangan pernikahan digital",
+  metadataBase: new URL(siteUrl),
+  title: defaultTitle,
+  description: defaultDescription,
+  openGraph: {
+    title: defaultTitle,
+    description: defaultDescription,
+    type: "website",
+    locale: "id_ID",
+    images: [
+      {
+        url: sharedImage,
+        width: 1200,
+        height: 630,
+        alt: defaultTitle,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: defaultTitle,
+    description: defaultDescription,
+    images: [sharedImage],
+  },
 };
 
 export const viewport: Viewport = {
