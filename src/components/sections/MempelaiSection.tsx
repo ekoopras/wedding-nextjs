@@ -100,7 +100,7 @@ export function MempelaiSection({
         className="mt-8 flex flex-col items-center"
       >
         <h3
-          className="text-3xl leading-snug font-normal tracking-wide text-stone-900"
+          className="text-2xl leading-snug font-bold tracking-wide text-stone-900"
           style={{ fontFamily: getFontFamily(typography.nameFont) }}
         >
           {person.fullName}

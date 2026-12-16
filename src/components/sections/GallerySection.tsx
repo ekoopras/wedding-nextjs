@@ -107,12 +107,12 @@ export function GallerySection({
               delay={0.1 + (index % 2) * 0.08}
               className="w-full overflow-hidden rounded-2xl bg-stone-200 shadow-md"
             >
-              <div className="aspect-[2/3] w-full overflow-hidden">
+              <div className="aspect-square w-full overflow-hidden">
                 <img
                   src={photo.src}
                   alt={photo.alt}
                   loading="lazy"
-                  className="h-full w-full object-cover object-center"
+                  className="h-full w-full object-contain object-center"
                 />
               </div>
             </SectionMotion>

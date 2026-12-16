@@ -72,7 +72,7 @@ function NamaANamaBContent() {
             <QuoteSection data={quoteData} />
             <MempelaiSection data={mempelaiData} />
             <AcaraSection data={acaraData} />
-            <LoveStorySection data={lovestoryData} />
+            {/* <LoveStorySection data={lovestoryData} /> */}
             <GallerySection data={galleryData} />
             <UcapanSection
               data={ucapanData}

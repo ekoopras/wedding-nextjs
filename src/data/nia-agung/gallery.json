@@ -18,7 +18,7 @@
     },
     "content": {
       "title": "Galeri",
-      "deskripsi": "Kumpulan potret momen kebersamaan kami yang tersimpan dalam bingkai kenangan.",
+      "deskripsi": "Dan kami bersyukur, dipertemukan Allah di waktu terbaik. Kini kami menanti hari istimewa kami.",
       "photos": [
         {
           "id": "foto-1",
@@ -39,6 +39,16 @@
           "id": "foto-4",
           "src": "/images/gallery/img4.jpeg",
           "alt": "Foto galeri 4"
+        },
+        {
+          "id": "foto-5",
+          "src": "/images/gallery/img5.jpeg",
+          "alt": "Foto galeri 5"
+        },
+        {
+          "id": "foto-6",
+          "src": "/images/gallery/img6.jpeg",
+          "alt": "Foto galeri 6"
         }
       ]
     }
