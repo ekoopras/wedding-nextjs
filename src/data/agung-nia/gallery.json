@@ -39,6 +39,16 @@
           "id": "foto-4",
           "src": "/images/gallery/img4.jpeg",
           "alt": "Foto galeri 4"
+        },
+        {
+          "id": "foto-5",
+          "src": "/images/gallery/img5.jpeg",
+          "alt": "Foto galeri 5"
+        },
+        {
+          "id": "foto-6",
+          "src": "/images/gallery/img6.jpeg",
+          "alt": "Foto galeri 6"
         }
       ]
     }
